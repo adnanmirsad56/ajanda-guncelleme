@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ajanDA – Gizlilik Politikası</title>
+<style>
+  :root { --bg:#f7f7fb; --fg:#1a1b23; --muted:#555768; --card:#fff; --line:#e3e3ee; --accent:#4f46e5; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111218; --fg:#e4e1ec; --muted:#a9a8b8; --card:#1b1c25; --line:#2c2d3a; --accent:#a5a8ff; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:1.6rem; margin:.2em 0; } h2 { font-size:1.15rem; margin:1.8em 0 .4em; color:var(--accent); }
+  .meta { color:var(--muted); font-size:.92rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:4px 18px; margin:14px 0; }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; } td, th { text-align:left; vertical-align:top; padding:8px 6px; border-top:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; border-top:0; } a { color:var(--accent); }
+  nav { margin:10px 0 0; } hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>ajanDA – Gizlilik Politikası</h1>
+<p class="meta">Son güncelleme: 14 Aralık 2026 · Uygulama: ajanDA (Google Play paket adı <code>com.adnanmirsad56.ajanda</code>)</p>
+<nav><a href="#en">English version below</a></nav>
+
+<div class="card">
+<p><strong>Kısaca:</strong> ajanDA'nın hesabı, sunucusu, reklamı ve kullanım takibi (analiz) yoktur. Notlarınız, hatırlatmalarınız ve ekleriniz
+yalnızca telefonunuzda saklanır. Geliştirici hiçbir kişisel verinizi almaz, görmez, satmaz ya da başkasıyla paylaşmaz. İnternet yalnızca
+sizin açtığınız birkaç özellik için kullanılır (aşağıda tek tek yazılı).</p>
+</div>
+
+<h2>1. Telefonunuzda saklanan bilgiler</h2>
+<p>Aşağıdakiler uygulamanın telefondaki kendi korumalı alanında tutulur ve uygulamayı kaldırdığınızda silinir:</p>
+<ul>
+  <li>Notlar ve hatırlatmalar (başlık, metin, tarih ve saatler, tür, renk, bildirim sesi tercihi).</li>
+  <li>Notlara sizin eklediğiniz ekler: fotoğraflar, kalemle çizimler, seçtiğiniz dosyalar, konumlar ve rehberden seçtiğiniz kişinin adı ile numarası.</li>
+  <li>Ayarlar ve kendi oluşturduğunuz türler.</li>
+  <li>Uygulama kilidi ve not şifreleri: PIN / şifre / desenin kendisi saklanmaz; yalnızca geri çevrilemeyen bir özeti (PBKDF2) saklanır.</li>
+  <li>Google yedeğine bağlandıysanız Google hesabınızın e-posta adresi (bağlantıyı göstermek ve unutulan kilidi kaldırırken hesabı doğrulamak için).</li>
+</ul>
+
+<h2>2. İzinler ve ne için kullanıldıkları</h2>
+<table>
+  <tr><th>İzin</th><th>Ne için</th></tr>
+  <tr><td>Bildirim, tam zamanlı alarm, açılışta başlatma, titreşim</td><td>Hatırlatmaları zamanında bildirmek ve telefon yeniden açılınca alarmları yeniden kurmak.</td></tr>
+  <tr><td>Kamera</td><td>Yalnızca not eklerken “Fotoğraf çek” ve canlı kamera önizlemesi için. Görüntü yalnızca siz çektiğinizde nota kaydedilir.</td></tr>
+  <tr><td>Konum</td><td>Yalnızca not eklerken “Konumum”a dokunduğunuzda o anki konumu bulmak için. Arka planda konum alınmaz.</td></tr>
+  <tr><td>Biyometri (parmak izi / yüz)</td><td>Uygulama kilidini ve şifreli notları açmak için. Doğrulamayı Android yapar; uygulama parmak izinize ya da yüz verinize erişmez.</td></tr>
+  <tr><td>İnternet</td><td>Yalnızca 3. bölümdeki özellikler için.</td></tr>
+</table>
+<p>Fotoğraf, dosya ve kişi seçimi Android'in kendi seçicileriyle yapılır; uygulama galerinize, dosyalarınıza ya da rehberinize genel erişim istemez,
+yalnızca sizin seçtiğiniz öğeyi alır.</p>
+
+<h2>3. İnternete giden bilgiler</h2>
+<ul>
+  <li><strong>Google Drive yedeği (isteğe bağlı):</strong> Ayarlar'dan Google hesabınıza bağlanırsanız notlarınız, hatırlatmalarınız ve ekleriniz
+    <em>kendi</em> Google Drive hesabınızdaki, yalnızca bu uygulamanın erişebildiği gizli uygulama klasörüne yedeklenir. Bu veriler geliştiriciye gitmez.
+    Google'ın bu verileri işlemesi <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>'na tabidir.</li>
+  <li><strong>Harita ve adres arama:</strong> Konum eklerken harita OpenStreetMap'ten indirilir; baktığınız bölge ve arama kutusuna yazdığınız metin
+    OpenStreetMap sunucularına gider (<a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Gizlilik Politikası</a>).
+    Harita görüntüleri bir süre telefonda saklanır.</li>
+  <li><strong>Yol tarifi:</strong> “Yol tarifi”ne dokunduğunuzda kayıtlı konum, telefonunuzdaki harita uygulamasına (ör. Google Haritalar) aktarılır.</li>
+  <li><strong>Paylaş:</strong> Bir notu paylaştığınızda, metni sizin seçtiğiniz uygulamaya Android'in paylaşım ekranıyla verilir.</li>
+</ul>
+<p>Bunların dışında uygulama internete bilgi göndermez. Reklam, analiz, çökme raporlama ya da takip kütüphanesi yoktur.</p>
+
+<h2>4. Paylaşım</h2>
+<p>Geliştirici kişisel verilerinizi toplamaz, satmaz, kiralamaz ve üçüncü kişilerle paylaşmaz.</p>
+
+<h2>5. Güvenlik</h2>
+<ul>
+  <li>İnternet bağlantıları şifreli (HTTPS) yapılır.</li>
+  <li>Şifreli notların metni ve ekleri, PIN girilmeden uygulamada gösterilmez.</li>
+  <li>“Dosyaya yedekle” ile oluşturduğunuz yedek dosyası şifrelenmez; bu dosyayı kimle paylaştığınıza dikkat edin.</li>
+  <li>Kilit bilgileri Android'in cihaz yedeğine dahil edilmez.</li>
+</ul>
+
+<h2>6. Verilerinizi silme</h2>
+<ul>
+  <li>Tek bir notu ya da hatırlatmayı uygulamada “Sil” ile silebilirsiniz.</li>
+  <li>Uygulamayı kaldırmak ya da Android Ayarları &gt; Uygulamalar &gt; ajanDA &gt; Depolama &gt; “Verileri temizle” telefondaki tüm verileri siler.</li>
+  <li>Google Drive yedeğini silmek için: Google Drive &gt; Ayarlar &gt; Uygulamaları yönet &gt; ajanDA &gt; “Gizli uygulama verilerini sil”.
+    Uygulamanın Google hesabınıza erişimini <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> adresinden kaldırabilirsiniz.</li>
+</ul>
+
+<h2>7. Çocuklar</h2>
+<p>ajanDA çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz.</p>
+
+<h2>8. Değişiklikler ve iletişim</h2>
+<p>Bu politika değişirse bu sayfa güncellenir ve üstteki tarih değişir. Sorularınız için: <a href="mailto:adnanmirsad56@gmail.com">adnanmirsad56@gmail.com</a></p>
+
+<hr>
+
+<h1 id="en">ajanDA – Privacy Policy</h1>
+<p class="meta">Last updated: 14 December 2026 · App: ajanDA (Google Play package <code>com.adnanmirsad56.ajanda</code>)</p>
+
+<div class="card">
+<p><strong>In short:</strong> ajanDA has no accounts, no servers, no ads and no analytics or tracking. Your notes, reminders and attachments are stored only
+on your phone. The developer does not receive, see, sell or share any of your personal data. The internet is used only for the few features you
+choose to use, listed below.</p>
+</div>
+
+<h2>1. Data stored on your phone</h2>
+<ul>
+  <li>Notes and reminders (title, text, dates and times, category, colour, notification sound choice).</li>
+  <li>Attachments you add: photos, pen drawings, files you pick, locations, and the name and number of a contact you pick.</li>
+  <li>Settings and your own categories.</li>
+  <li>App lock and note passwords: the PIN / password / pattern itself is never stored, only a one-way hash (PBKDF2).</li>
+  <li>If you connect Google backup, your Google account e-mail address (to show the connection and to verify the account when removing a forgotten lock).</li>
+</ul>
+<p>This data stays in the app's private storage and is deleted when you uninstall the app.</p>
+
+<h2>2. Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Purpose</th></tr>
+  <tr><td>Notifications, exact alarms, run at startup, vibration</td><td>To deliver reminders on time and restore alarms after a restart.</td></tr>
+  <tr><td>Camera</td><td>Only for “Take photo” and the live camera preview when adding to a note. A picture is saved only when you take it.</td></tr>
+  <tr><td>Location</td><td>Only when you tap “My location” while adding a location to a note. No background location.</td></tr>
+  <tr><td>Biometrics</td><td>To unlock the app and locked notes. Android performs the check; the app never accesses fingerprint or face data.</td></tr>
+  <tr><td>Internet</td><td>Only for the features in section 3.</td></tr>
+</table>
+<p>Photos, files and contacts are picked with Android's own pickers; the app gets only the item you select, not general access.</p>
+
+<h2>3. Data sent over the internet</h2>
+<ul>
+  <li><strong>Google Drive backup (optional):</strong> if you connect your Google account, your notes, reminders and attachments are backed up to the hidden
+    app folder in <em>your own</em> Google Drive, accessible only to this app. This data is not sent to the developer. Google's processing is governed by the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  <li><strong>Map and address search:</strong> map images come from OpenStreetMap; the area you view and the text you search are sent to OpenStreetMap servers
+    (<a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Privacy Policy</a>). Map images are cached on the phone for a while.</li>
+  <li><strong>Directions:</strong> when you tap “Directions”, the saved location is handed to the map app on your phone (e.g. Google Maps).</li>
+  <li><strong>Share:</strong> when you share a note, its text is given to the app you choose through Android's share screen.</li>
+</ul>
+<p>Apart from these, the app sends no data. It contains no advertising, analytics, crash-reporting or tracking libraries.</p>
+
+<h2>4. Sharing</h2>
+<p>The developer does not collect, sell, rent or share your personal data with third parties.</p>
+
+<h2>5. Security</h2>
+<p>Network connections use HTTPS. Locked notes and their attachments are not shown without the PIN. Backup files you export with “Back up to file” are not
+encrypted, so take care who you share them with. Lock data is excluded from Android device backup.</p>
+
+<h2>6. Deleting your data</h2>
+<p>Delete a single item with “Delete” in the app. Uninstalling the app, or Android Settings &gt; Apps &gt; ajanDA &gt; Storage &gt; “Clear data”, deletes everything
+on the phone. To delete the Drive backup: Google Drive &gt; Settings &gt; Manage apps &gt; ajanDA &gt; “Delete hidden app data”; you can remove the app's access at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>7. Children</h2>
+<p>ajanDA is not directed at children and does not knowingly collect data from children.</p>
+
+<h2>8. Changes and contact</h2>
+<p>If this policy changes, this page will be updated together with the date above. Contact: <a href="mailto:adnanmirsad56@gmail.com">adnanmirsad56@gmail.com</a></p>
+</main>
+</body>
+</html>
